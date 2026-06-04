@@ -1,0 +1,288 @@
+/* ═══════════════════════════════════════════════════════
+   Agents Page Styles
+   ═══════════════════════════════════════════════════════ */
+
+.agents-page {
+  padding: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ── Search bar ──────────────────────────────────────── */
+.agents-search {
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.agents-search__icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+.agents-search__icon svg { width: 16px; height: 16px; }
+
+.agents-search__input {
+  width: 100%;
+  max-width: 380px;
+  padding: 10px 14px 10px 42px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.agents-search__input::placeholder { color: var(--text-muted); }
+.agents-search__input:focus {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-accent);
+}
+
+.agents-search__clear {
+  position: absolute;
+  left: 358px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+  padding: 4px;
+}
+.agents-search__clear:hover { color: var(--text-primary); }
+
+/* ── Skeleton ────────────────────────────────────────── */
+.agents-skeleton { display: flex; flex-direction: column; gap: 12px; }
+
+/* ── Table ───────────────────────────────────────────── */
+.agents-table-wrap {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.agents-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.agents-table thead {
+  background: var(--bg-elevated);
+  border-bottom: 1px solid var(--border);
+}
+
+.agents-table th {
+  padding: 14px 20px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.agents-table__row {
+  border-bottom: 1px solid var(--border);
+  transition: background 0.15s;
+}
+.agents-table__row:last-child { border-bottom: none; }
+.agents-table__row:hover { background: var(--bg-elevated); }
+
+.agents-table td {
+  padding: 16px 20px;
+  color: var(--text-primary);
+  vertical-align: middle;
+}
+
+/* Agent name cell */
+.agent-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.agent-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--accent-glow);
+  border: 1px solid rgba(245,166,35,0.3);
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.agent-name  { font-weight: 500; }
+.agent-email { color: var(--text-secondary); }
+.agent-mobile { color: var(--text-secondary); font-size: 13px; }
+.agent-date  { color: var(--text-muted); font-size: 13px; }
+
+/* Action buttons */
+.agent-actions { display: flex; gap: 6px; }
+
+.agent-action-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.agent-action-btn svg { width: 15px; height: 15px; }
+
+.agent-action-btn--edit:hover {
+  background: var(--accent-faint);
+  color: var(--accent);
+  border-color: rgba(245,166,35,0.3);
+}
+.agent-action-btn--delete:hover {
+  background: var(--error-bg);
+  color: var(--error);
+  border-color: rgba(248,113,113,0.3);
+}
+
+/* Table footer */
+.agents-table__footer {
+  padding: 12px 20px;
+  font-size: 13px;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+  background: var(--bg-elevated);
+}
+
+/* ── Agent form ──────────────────────────────────────── */
+.agent-form { display: flex; flex-direction: column; gap: 20px; }
+
+.agent-form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.agent-form__field { display: flex; flex-direction: column; gap: 7px; }
+
+.agent-form__label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+.agent-form__required { color: var(--accent); margin-left: 3px; }
+
+.agent-form__mobile {
+  display: flex;
+  gap: 10px;
+}
+
+.agent-form__select {
+  padding: 10px 12px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 14px;
+  outline: none;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+.agent-form__select:focus {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-accent);
+}
+
+.agent-form__input {
+  flex: 1;
+  padding: 10px 14px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.agent-form__input::placeholder { color: var(--text-muted); }
+.agent-form__input:focus {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-accent);
+}
+.agent-form__input--error { border-color: var(--error); }
+.agent-form__error { font-size: 12px; color: var(--error); }
+
+.agent-form__actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  padding-top: 4px;
+  border-top: 1px solid var(--border);
+  margin-top: 4px;
+}
+
+/* ── Delete confirm ──────────────────────────────────── */
+.delete-confirm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+  padding: 8px 0 4px;
+}
+
+.delete-confirm__icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--error-bg);
+  border: 1px solid rgba(248,113,113,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--error);
+}
+.delete-confirm__icon svg { width: 24px; height: 24px; }
+
+.delete-confirm__text {
+  font-size: 14px;
+  color: var(--text-secondary);
+  max-width: 280px;
+  line-height: 1.6;
+}
+
+.delete-confirm__actions {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .agents-page { padding: 24px 16px; }
+  .agent-form__row { grid-template-columns: 1fr; }
+  .agents-table { font-size: 13px; }
+  .agents-table th, .agents-table td { padding: 12px 14px; }
+  .agent-email, .agent-date { display: none; }
+}
